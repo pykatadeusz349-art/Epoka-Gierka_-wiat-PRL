@@ -1,2 +1,2 @@
-# Epoka-Gierka_-wiat-PRL
+# Epoka-Gierka
 Gra o gierka 
